@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyFlow - Focus Timer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">StudyFlow</div>
+        <ul class="nav-links">
+            <li><a href="index.html" class="nav-btn">Dashboard</a></li>
+            <li><a href="tasks.html" class="nav-btn">Tasks</a></li>
+            <li><a href="timer.html" class="nav-btn active">Timer</a></li>
+            <li><a href="stats.html" class="nav-btn">Stats</a></li>
+            <li><a href="settings.html" class="nav-btn">Settings</a></li>
+        </ul>
+    </nav>
+
+    <main class="timer-container">
+        <header class="page-header">
+            <h1>Focus Timer ⏳</h1>
+            <p>Lock in your attention and use the Pomodoro technique to make deep progress.</p>
+        </header>
+
+        <section class="timer-card">
+            <div class="status-indicator" id="timer-label">Focus Session</div>
+            
+            <div class="time-display" id="time-strings">25:00</div>
+            
+            <audio id="alarm-sound" src="https://actions.google.com/sounds/v1/alarms/digital_watch_alarm_long.ogg" preload="auto"></audio>
+
+            <div class="timer-controls">
+                <button id="start-btn" class="control-btn play-btn">Start</button>
+                <button id="pause-btn" class="control-btn pause-btn" disabled>Pause</button>
+                <button id="reset-btn" class="control-btn reset-btn">Reset</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="timer.js"></script>
+</body>
+</html>

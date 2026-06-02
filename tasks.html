@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyFlow - Task Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Global Navigation Bar -->
+    <nav class="navbar">
+        <div class="logo">StudyFlow</div>
+        <ul class="nav-links">
+            <li><a href="index.html" class="nav-btn">Dashboard</a></li>
+            <li><a href="tasks.html" class="nav-btn active">Tasks</a></li>
+            <li><a href="timer.html" class="nav-btn">Timer</a></li>
+            <li><a href="stats.html" class="nav-btn">Stats</a></li>
+            <li><a href="settings.html" class="nav-btn">Settings</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Container Layout -->
+    <main class="tasks-container">
+        
+        <header class="page-header">
+            <h1>Task Management 📝</h1>
+            <p>Break down your study topics into smaller, actionable items.</p>
+        </header>
+
+        <!-- Task Input Box -->
+        <section class="task-input-section">
+            <form id="task-form">
+                <input type="text" id="task-input" placeholder="e.g., Read Physics Chapter 4, Code navbar..." required maxlength="100">
+                <button type="submit" id="add-task-btn">Add Task</button>
+            </form>
+        </section>
+
+        <!-- Dynamic Task Lists -->
+        <section class="lists-wrapper">
+            <div class="list-box">
+                <h3>Active Study Tasks</h3>
+                <ul id="active-tasks-list" class="task-list">
+                    <!-- JavaScript dynamically adds items here -->
+                </ul>
+            </div>
+
+            <div class="list-box completed-box">
+                <h3>Completed Items</h3>
+                <ul id="completed-tasks-list" class="task-list completed">
+                    <!-- JavaScript dynamically adds items here -->
+                </ul>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Link to the dedicated tasks engine logic -->
+    <script src="tasks.js"></script>
+</body>
+</html>

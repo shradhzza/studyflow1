@@ -1,0 +1,531 @@
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f6f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Navbar Styling */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #2c3e50;
+    padding: 1rem 2rem;
+    color: white;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+    color: #3498db;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li {
+    margin-left: 1.5rem;
+}
+
+.nav-links a {
+    color: #bdc3c7;
+    text-decoration: none;
+    font-size: 1rem;
+    padding: 0.5rem 0.8rem;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+.nav-links a:hover, .nav-links a.active {
+    color: white;
+    background-color: #34495e;
+}
+
+.nav-links a.active {
+    border-bottom: 2px solid #3498db;
+    border-radius: 4px 4px 0 0;
+}
+
+/* Dashboard Core Layout */
+.dashboard-container {
+    max-width: 1200px;
+    margin: 3rem auto;
+    padding: 0 2rem;
+}
+
+.welcome-banner {
+    margin-bottom: 2.5rem;
+}
+
+.welcome-banner h1 {
+    font-size: 2.2rem;
+    color: #2c3e50;
+    margin-bottom: 0.5rem;
+}
+
+.welcome-banner p {
+    color: #7f8c8d;
+    font-size: 1.1rem;
+}
+
+/* CSS Grid for Quick Summary Cards */
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+.card {
+    background: white;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    border-top: 4px solid #3498db;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+.card h3 {
+    font-size: 1.1rem;
+    color: #7f8c8d;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 1rem;
+}
+
+.card .card-number {
+    font-size: 2.8rem;
+    font-weight: bold;
+    color: #2c3e50;
+    margin-bottom: 0.5rem;
+}
+
+.card .card-subtext {
+    color: #95a5a6;
+    font-size: 0.9rem;
+    margin-bottom: 1.5rem;
+}
+
+.card .card-link {
+    display: inline-block;
+    color: #3498db;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: color 0.2s;
+}
+
+.card .card-link:hover {
+    color: #2980b9;
+}
+/* --- Tasks Page Custom Layout & Styling --- */
+.tasks-container {
+    max-width: 800px;
+    margin: 3rem auto;
+    padding: 0 1.5rem;
+}
+
+.page-header {
+    margin-bottom: 2rem;
+}
+
+.task-input-section {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    margin-bottom: 2rem;
+}
+
+#task-form {
+    display: flex;
+    gap: 1rem;
+}
+
+#task-input {
+    flex: 1;
+    padding: 0.8rem 1rem;
+    border: 2px solid #e2e8f0;
+    border-radius: 6px;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+#task-input:focus {
+    border-color: #3498db;
+}
+
+#add-task-btn {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    padding: 0.8rem 1.5rem;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+#add-task-btn:hover {
+    background-color: #2980b9;
+}
+
+/* Lists styling */
+.lists-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.list-box {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.list-box h3 {
+    font-size: 1.1rem;
+    color: #2c3e50;
+    margin-bottom: 1rem;
+    border-bottom: 2px solid #f4f6f9;
+    padding-bottom: 0.5rem;
+}
+
+.task-list {
+    list-style: none;
+}
+
+/* Individual Interactive Task Elements */
+.task-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.8rem 1rem;
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    margin-bottom: 0.5rem;
+    transition: all 0.2s ease;
+}
+
+.task-item:hover {
+    border-color: #cbd5e1;
+    background-color: #f1f5f9;
+}
+
+.task-item-left {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    cursor: pointer;
+}
+
+.task-checkbox {
+    width: 1.2rem;
+    height: 1.2rem;
+    cursor: pointer;
+}
+
+.task-text {
+    font-size: 1rem;
+    color: #334155;
+}
+
+/* Completed Specific Styles */
+.completed-box h3 {
+    color: #7f8c8d;
+}
+
+.completed .task-text {
+    text-decoration: line-through;
+    color: #94a3b8;
+}
+
+.delete-btn {
+    background: none;
+    border: none;
+    color: #e74c3c;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    padding: 0.2rem 0.5rem;
+    border-radius: 4px;
+    transition: background-color 0.2s;
+}
+
+.delete-btn:hover {
+    background-color: #fde8e8;
+}
+/* --- Timer Page Styling --- */
+.timer-container {
+    max-width: 600px;
+    margin: 3rem auto;
+    padding: 0 1.5rem;
+    text-align: center;
+}
+
+.timer-card {
+    background: white;
+    padding: 3.5rem 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    border-bottom: 5px solid #e67e22; /* Warm Pomodoro Accent Color */
+    margin-top: 2rem;
+}
+
+.status-indicator {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #e67e22;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 1rem;
+}
+
+.time-display {
+    font-size: 5.5rem;
+    font-weight: 700;
+    color: #2c3e50;
+    font-family: monospace, sans-serif;
+    letter-spacing: -2px;
+    margin-bottom: 2rem;
+}
+
+.timer-controls {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.control-btn {
+    border: none;
+    padding: 0.8rem 2rem;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.play-btn {
+    background-color: #2ecc71;
+    color: white;
+}
+.play-btn:hover { background-color: #27ae60; }
+
+.pause-btn {
+    background-color: #f1c40f;
+    color: white;
+}
+.pause-btn:hover { background-color: #f39c12; }
+.pause-btn:disabled {
+    background-color: #cbd5e1;
+    cursor: not-allowed;
+}
+
+.reset-btn {
+    background-color: #e74c3c;
+    color: white;
+}
+.reset-btn:hover { background-color: #c0392b; }
+/* --- Stats Page Custom Styling --- */
+.stats-container {
+    max-width: 800px;
+    margin: 3rem auto;
+    padding: 0 1.5rem;
+}
+
+.stats-cards-row {
+    display: flex;
+    gap: 1.5rem;
+    margin-bottom: 2.5rem;
+}
+
+.stat-mini-card {
+    flex: 1;
+    background: white;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    border-left: 4px solid #9b59b6; /* Royal Purple Accent Color for Analytics */
+}
+
+.stat-mini-card h4 {
+    font-size: 0.9rem;
+    color: #7f8c8d;
+    text-transform: uppercase;
+    margin-bottom: 0.5rem;
+}
+
+.stat-mini-card p {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #2c3e50;
+}
+
+.chart-section {
+    background: white;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.chart-section h3 {
+    color: #2c3e50;
+    margin-bottom: 1.5rem;
+}
+
+.chart-wrapper {
+    position: relative;
+    margin-top: 2rem;
+    background: #f8fafc;
+    padding: 2rem 1.5rem;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+}
+
+.goal-line-label {
+    text-align: right;
+    font-size: 0.85rem;
+    color: #9b59b6;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.progress-track-container {
+    background-color: #e2e8f0;
+    height: 30px;
+    width: 100%;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.progress-fill-bar {
+    background: linear-gradient(90deg, #9b59b6, #8e44ad);
+    height: 100%;
+    width: 0%; /* Driven dynamically by JS initialization updates */
+    border-radius: 15px;
+    transition: width 1s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.chart-footer-note {
+    margin-top: 1.5rem;
+    color: #7f8c8d;
+    font-size: 0.9rem;
+    text-align: center;
+}
+/* --- Settings Page Custom Styling --- */
+.settings-container {
+    max-width: 600px;
+    margin: 3rem auto;
+    padding: 0 1.5rem;
+}
+
+.settings-card {
+    background: white;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    margin-bottom: 2rem;
+    border-top: 4px solid #16a085; /* Teal Accent for Settings */
+}
+
+.settings-card h3 {
+    color: #2c3e50;
+    margin-bottom: 0.5rem;
+}
+
+.settings-help-text {
+    color: #7f8c8d;
+    font-size: 0.9rem;
+    margin-bottom: 1.5rem;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    font-weight: 600;
+    color: #34495e;
+}
+
+.form-group input {
+    padding: 0.7rem 1rem;
+    border: 2px solid #e2e8f0;
+    border-radius: 6px;
+    font-size: 1rem;
+    outline: none;
+    width: 100%;
+    max-width: 150px;
+}
+
+.form-group input:focus {
+    border-color: #16a085;
+}
+
+.save-settings-btn {
+    background-color: #16a085;
+    color: white;
+    border: none;
+    padding: 0.8rem 1.5rem;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.save-settings-btn:hover {
+    background-color: #117a65;
+}
+
+.status-msg {
+    margin-top: 1rem;
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: #27ae60;
+}
+
+/* Danger Zone block decoration adjustments */
+.danger-zone {
+    border-top: 4px solid #e74c3c;
+}
+
+.clear-btn {
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+    padding: 0.7rem 1.2rem;
+    font-size: 0.95rem;
+    font-weight: 600;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.clear-btn:hover {
+    background-color: #c0392b;
+}

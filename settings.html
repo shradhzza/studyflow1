@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyFlow - Settings</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">StudyFlow</div>
+        <ul class="nav-links">
+            <li><a href="index.html" class="nav-btn">Dashboard</a></li>
+            <li><a href="tasks.html" class="nav-btn">Tasks</a></li>
+            <li><a href="timer.html" class="nav-btn">Timer</a></li>
+            <li><a href="stats.html" class="nav-btn">Stats</a></li>
+            <li><a href="settings.html" class="nav-btn active">Settings</a></li>
+        </ul>
+    </nav>
+
+    <main class="settings-container">
+        <header class="page-header">
+            <h1>Configuration & Settings ⚙️</h1>
+            <p>Customize your focus preferences and control your application data metrics.</p>
+        </header>
+
+        <section class="settings-card">
+            <h3>Timer Preferences</h3>
+            <p class="settings-help-text">Set how many minutes you want your deep focus blocks to last.</p>
+            
+            <form id="settings-form">
+                <div class="form-group">
+                    <label for="work-duration">Focus Duration (Minutes):</label>
+                    <input type="number" id="work-duration" min="1" max="180" required>
+                </div>
+                
+                <button type="submit" class="save-settings-btn">Save Preferences</button>
+            </form>
+
+            <div id="save-status-msg" class="status-msg"></div>
+        </section>
+
+        <section class="settings-card danger-zone">
+            <h3>Danger Zone</h3>
+            <p class="settings-help-text">Resetting will permanently wipe your logged study time tracker and active task metrics.</p>
+            <button id="clear-data-btn" class="clear-btn">Clear All App Data</button>
+        </section>
+    </main>
+
+    <script src="settings.js"></script>
+</body>
+</html>

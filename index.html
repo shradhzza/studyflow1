@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyFlow - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Global Navigation Bar -->
+    <nav class="navbar">
+        <div class="logo">StudyFlow</div>
+        <ul class="nav-links">
+            <li><a href="index.html" class="nav-btn active">Dashboard</a></li>
+            <li><a href="tasks.html" class="nav-btn">Tasks</a></li>
+            <li><a href="timer.html" class="nav-btn">Timer</a></li>
+            <li><a href="stats.html" class="nav-btn">Stats</a></li>
+            <li><a href="settings.html" class="nav-btn">Settings</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Dashboard Content -->
+    <main class="dashboard-container">
+        
+        <!-- Welcome Header -->
+        <header class="welcome-banner">
+            <h1>Welcome back, Achiever! 👋</h1>
+            <p>Ready to crush your goals today? Here is your daily overview.</p>
+        </header>
+
+        <!-- Quick Stats Cards Grid -->
+        <section class="grid-container">
+            
+            <!-- Tasks Summary Card -->
+            <div class="card">
+                <h3>Pending Tasks</h3>
+                <p class="card-number" id="dash-task-count">5</p>
+                <p class="card-subtext">Items left on your list today</p>
+                <a href="tasks.html" class="card-link">Manage Tasks →</a>
+            </div>
+
+            <!-- Timer Summary Card -->
+            <div class="card">
+                <h3>Focus Session</h3>
+                <p class="card-number" id="dash-timer-status">25:00</p>
+                <p class="card-subtext">Ready for your next Pomodoro block</p>
+                <a href="timer.html" class="card-link">Start Timer →</a>
+            </div>
+
+            <!-- Stats Summary Card -->
+            <div class="card">
+                <h3>Today's Study Time</h3>
+                <p class="card-number" id="dash-study-time">2.5 hrs</p>
+                <p class="card-subtext">Great job! You are hitting your streak</p>
+                <a href="stats.html" class="card-link">View Deep Analytics →</a>
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

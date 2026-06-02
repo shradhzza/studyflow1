@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyFlow - Analytics</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">StudyFlow</div>
+        <ul class="nav-links">
+            <li><a href="index.html" class="nav-btn">Dashboard</a></li>
+            <li><a href="tasks.html" class="nav-btn">Tasks</a></li>
+            <li><a href="timer.html" class="nav-btn">Timer</a></li>
+            <li><a href="stats.html" class="nav-btn active">Stats</a></li>
+            <li><a href="settings.html" class="nav-btn">Settings</a></li>
+        </ul>
+    </nav>
+
+    <main class="stats-container">
+        <header class="page-header">
+            <h1>Your Analytics Dashboard 📊</h1>
+            <p>Review your total focus data and see how close you are to smashing your weekly milestones.</p>
+        </header>
+
+        <section class="stats-cards-row">
+            <div class="stat-mini-card">
+                <h4>Total Time Focused</h4>
+                <p id="stats-total-time">0 mins</p>
+            </div>
+            <div class="stat-mini-card">
+                <h4>Weekly Progress</h4>
+                <p id="stats-progress-percent">0%</p>
+            </div>
+        </section>
+
+        <section class="chart-section">
+            <h3>Weekly Focus Tracking</h3>
+            <div class="chart-wrapper">
+                <div class="goal-line-label">Goal: 5 Hours (300 mins)</div>
+                
+                <div class="progress-track-container">
+                    <div id="visual-progress-bar" class="progress-fill-bar"></div>
+                </div>
+            </div>
+            <p class="chart-footer-note">Keep logging focus blocks on the <strong>Timer page</strong> to see this fill up!</p>
+        </section>
+    </main>
+
+    <script src="stats.js"></script>
+</body>
+</html>
